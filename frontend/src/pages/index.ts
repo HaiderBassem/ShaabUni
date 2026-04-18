@@ -1,0 +1,12 @@
+export { default as LoginPage } from "./Login";
+export { default as DashboardPage } from "./Dashboard";
+export { default as StudentListPage } from "./students/StudentList";
+export { default as SettingsPage } from "./Settings";
+export { default as EnrollStudentPage } from "./enrollment/EnrollStudent";
+export { default as GradeEntryPage } from "./academic/GradeEntry";
+export { default as InvoicesPage } from "./financial/Invoices";
+export { default as SubjectsPage } from "./academic/Subjects";
+export { default as PromotionsPage } from "./academic/Promotions";
+export { default as TuitionsPage } from "./financial/Tuitions";
+export { default as DiscountsPage } from "./financial/Discounts";
+export { default as HireEmployeePage } from "./admin/HireEmployee";
